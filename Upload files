@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Trading Signals Pro 🔥</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+        }
+        .box {
+            background: #1e293b;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        input {
+            padding: 10px;
+            margin: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+        button {
+            padding: 10px 20px;
+            background: green;
+            border: none;
+            color: white;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🔥 Trading Signals Pro</h1>
+
+<div id="login">
+    <h2>Connexion</h2>
+    <input type="text" id="username" placeholder="Nom">
+    <input type="password" id="password" placeholder="Mot de passe">
+    <br>
+    <button onclick="login()">Se connecter</button>
+</div>
+
+<div id="app" style="display:none;">
+
+    <div class="box">
+        <h2>📈 Signal Gratuit</h2>
+        <p>BTC/USD → ACHETER</p>
+    </div>
+
+    <div class="box" id="vip" style="display:none;">
+        <h2>💎 VIP SIGNAL</h2>
+        <p>Entrée: 60,000</p>
+        <p>Sortie: 63,000</p>
+    </div>
+
+    <div class="box">
+        <button onclick="unlockVIP()">Débloquer VIP</button>
+    </div>
+
+</div>
+
+<script>
+function login() {
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    if(user === "admin" && pass === "1234") {
+        document.getElementById("login").style.display = "none";
+        document.getElementById("app").style.display = "block";
+    } else {
+        alert("Erreur de connexion ❌");
+    }
+}
+
+function unlockVIP() {
+    alert("Paiement via WhatsApp");
+    document.getElementById("vip").style.display = "block";
+}
+</script>
+
+</body>
+</html>
